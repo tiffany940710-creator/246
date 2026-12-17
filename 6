@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>備課工具箱 | 華語教學入口</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+      background-color: #f4f5f7;
+      color: #1c1f24;
+    }
+    .entry-card {
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+    .entry-card:hover {
+      transform: translateY(-3px);
+      border-color: #4f46e5;
+      box-shadow: 0 10px 24px -12px rgba(79, 70, 229, 0.25);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- 頁首：改用教學現場情境敘事 -->
+  <header class="bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6 py-10">
+      <p class="text-xs font-semibold tracking-widest text-indigo-600 uppercase mb-2">
+        TCFL LESSON PREP • 8+ APPS
+      </p>
+      <h1 class="text-3xl md:text-4xl font-bold text-slate-900">
+        華語備課工具箱
+      </h1>
+      <p class="mt-3 text-slate-600 text-sm md:text-base max-w-2xl leading-relaxed">
+        備課時不用再四處翻找檔案。這裡收錄了 8 個獨立小工具：網頁版放在 GitHub Pages，Python 版放在 Streamlit Cloud，點開就能直接動手備課。
+      </p>
+    </div>
+  </header>
+
+  <!-- 主區 -->
+  <main class="max-w-6xl mx-auto px-6 py-9 flex-1 w-full space-y-11">
+
+    <!-- 基礎 5 項 -->
+    <section aria-labelledby="title-basic">
+      <div class="mb-5">
+        <h2 id="title-basic" class="text-xl font-bold text-slate-900">
+          課堂必備五件套
+        </h2>
+        <p class="text-xs text-slate-500 mt-1">
+          從詞彙、語法、看圖理解、詞彙分級到雙人互動，把最耗時的備課環節先撐起來。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+        <!-- 1 -->
+        <article class="entry-card bg-white rounded-xl border border-slate-200 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+              <span class="text-indigo-600 font-semibold">必備 01</span>
+              <span>GitHub Pages</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">生詞簡報製作提示詞生成器</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              挑好這課要教的詞彙與學生程度，就能把簡報提示詞拼出來，省去從零發想例句與重點的力氣。
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 text-right">
+            <a href="https://YOUR_USERNAME.github.io/vocab-slide-prompt/" target="_blank" rel="noopener noreferrer"
+               class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">
+              打開工具 →
+            </a>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="entry-card bg-white rounded-xl border border-slate-200 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+              <span class="text-indigo-600 font-semibold">必備 02</span>
+              <span>GitHub Pages</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">語法點簡報製作提示詞生成器</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              遇到難懂的句型別硬塞規則，先用它整理出教學脈絡與簡報提示詞，讓講解更有層次。
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 text-right">
+            <a href="https://YOUR_USERNAME.github.io/grammar-slide-prompt/" target="_blank" rel="noopener noreferrer"
+               class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">
+              打開工具 →
+            </a>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="entry-card bg-white rounded-xl border border-slate-200 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+              <span class="text-indigo-600 font-semibold">必備 03</span>
+              <span>GitHub Pages</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">生詞示意表徵圖／影片生成器</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              用畫面幫抽象詞彙找個落腳處，產出示意圖或短影音靈感與提示詞，學生更容易看懂意思。
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 text-right">
+            <a href="https://YOUR_USERNAME.github.io/vocab-visual-generator/" target="_blank" rel="noopener noreferrer"
+               class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">
+              打開工具 →
+            </a>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="entry-card bg-white rounded-xl border border-slate-200 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+              <span class="text-indigo-600 font-semibold">必備 04</span>
+              <span>Streamlit Cloud</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">教材比對資料庫（國教院等級比對）</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              拿課文來對照詞彙等級，順便連到國教院等級查詢，心裡有譜才知道這份教材對學生太難還是太簡單。
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 text-right">
+            <a href="https://YOUR_STREAMLIT_APP_4.streamlit.app/" target="_blank" rel="noopener noreferrer"
+               class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">
+              打開工具 →
+            </a>
+          </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="entry-card bg-white rounded-xl border border-slate-200 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+              <span class="text-indigo-600 font-semibold">必備 05</span>
+              <span>GitHub Pages</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Information Gap（資訊差）工作單生成器</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              讓學生真的有話要問、有資訊要補，快速做出雙人資訊差工作單，把課堂時間留給開口說。
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 text-right">
+            <a href="https://YOUR_USERNAME.github.io/info-gap-worksheet/" target="_blank" rel="noopener noreferrer"
+               class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">
+              打開工具 →
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 進階 3 項 -->
+    <section aria-labelledby="title-adv">
+      <div class="mb-5">
+        <h2 id="title-adv" class="text-xl font-bold text-slate-900">
+          自主發想進階區（3 項）
+        </h2>
+        <p class="text-xs text-slate-500 mt-1">
+          針對學習者在聽、說、讀、寫、漢字或文化上的卡關處動手做小工具，也讓總數穩穩超過 8 個。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+        <!-- 6 -->
+        <article class="entry-card bg-white rounded-xl border border-indigo-200 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+              <span class="text-emerald-700 font-semibold">進階 A</span>
+              <span>GitHub / Streamlit</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">自創華語教學輔助工具 A</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              （請換成你的實際工具）從學生常卡住的漢字、書寫或詞彙盲點切入，幫老師少做一點重複整理。
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 text-right">
+            <a href="https://YOUR_USERNAME.github.io/custom-tool-a/" target="_blank" rel="noopener noreferrer"
+               class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">
+              打開工具 →
+            </a>
+          </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="entry-card bg-white rounded-xl border border-indigo-200 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+              <span class="text-emerald-700 font-semibold">進階 B</span>
+              <span>Streamlit / GitHub</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">自創華語教學輔助工具 B</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              （請換成你的實際工具）鎖定聽說或文化理解的真實痛點，用小工具把繁瑣備課步驟縮短。
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 text-right">
+            <a href="https://YOUR_STREAMLIT_APP_7.streamlit.app/" target="_blank" rel="noopener noreferrer"
+               class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">
+              打開工具 →
+            </a>
+          </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="entry-card bg-white rounded-xl border border-indigo-200 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+              <span class="text-emerald-700 font-semibold">進階 C</span>
+              <span>GitHub / Streamlit</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">自創華語教學輔助工具 C</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              （請換成你的第 8 個工具）補齊第八個獨立應用位置，把課後練習、閱讀或文化補充串起來。
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 text-right">
+            <a href="https://YOUR_USERNAME.github.io/custom-tool-c/" target="_blank" rel="noopener noreferrer"
+               class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">
+              打開工具 →
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 頁尾（無姓名、無學號） -->
+  <footer class="bg-white border-t border-slate-200 mt-10">
+    <div class="max-w-6xl mx-auto px-6 py-5 text-xs text-slate-500 flex flex-col sm:flex-row justify-between gap-2">
+      <span>華語備課工具箱</span>
+      <span>GitHub Pages 靜態入口 • 不含個人姓名與學號</span>
+    </div>
+  </footer>
+
+</body>
+</html>
