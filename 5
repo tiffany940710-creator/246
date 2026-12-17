@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TCFL Prep Console | 華語備課系統入口</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+      background-color: #0b1120;
+      color: #e2e8f0;
+    }
+    .row-hover {
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+    .row-hover:hover {
+      background-color: rgba(30, 41, 59, 0.75);
+      border-color: #38bdf8;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased">
+
+  <!-- 頂部導覽列 -->
+  <header class="border-b border-slate-800 bg-slate-950/70 backdrop-blur sticky top-0 z-10">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <span class="w-2.5 h-2.5 rounded-full bg-sky-400"></span>
+        <h1 class="text-lg font-bold tracking-wide text-white">華語教學備課系統入口</h1>
+      </div>
+      <div class="flex items-center gap-2 text-xs text-slate-400">
+        <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">共 8 項應用</span>
+        <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">GitHub Pages / Streamlit</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- 主內容 -->
+  <main class="max-w-5xl mx-auto px-6 py-10 flex-1 w-full">
+
+    <div class="mb-8">
+      <p class="text-slate-400 text-sm leading-relaxed max-w-2xl">
+        整合課堂教學基礎工具（5 項）與自主發想進階工具（3 項），點擊右側按鈕即可直接開啟對應的獨立應用程式。
+      </p>
+    </div>
+
+    <!-- 篩選標籤 -->
+    <div class="flex flex-wrap gap-2 mb-6" role="group" aria-label="篩選工具分類">
+      <button type="button" data-cat="all" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-medium transition">
+        全部 (8)
+      </button>
+      <button type="button" data-cat="core" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-medium transition">
+        基礎必備 (5)
+      </button>
+      <button type="button" data-cat="adv" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-medium transition">
+        進階決勝 (3)
+      </button>
+    </div>
+
+    <!-- 工具清單 -->
+    <div id="tool-list" class="space-y-3">
+
+      <!-- 1 -->
+      <div class="row-hover rounded-xl border border-slate-800 bg-slate-900/50 px-5 py-4 flex flex-col md:flex-row md:items-center justify-between gap-4" data-cat="core">
+        <div class="flex-1 min-w-0">
+          <div class="flex items-center gap-2.5 mb-1">
+            <span class="text-xs font-mono text-sky-400">01</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-sky-500/10 text-sky-300 border border-sky-500/20">基礎必備</span>
+            <span class="text-xs text-slate-500">HTML • GitHub Pages</span>
+          </div>
+          <h2 class="text-base font-semibold text-white">生詞簡報製作提示詞生成器</h2>
+          <p class="text-xs text-slate-400 mt-0.5">輸入生詞與教學目標，生成簡報大綱與提示詞。</p>
+        </div>
+        <a href="https://YOUR_USERNAME.github.io/vocab-slide-prompt/" target="_blank" rel="noopener noreferrer"
+           class="shrink-0 inline-flex items-center justify-center px-4 py-2 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-bold transition">
+          開啟工具 ↗
+        </a>
+      </div>
+
+      <!-- 2 -->
+      <div class="row-hover rounded-xl border border-slate-800 bg-slate-900/50 px-5 py-4 flex flex-col md:flex-row md:items-center justify-between gap-4" data-cat="core">
+        <div class="flex-1 min-w-0">
+          <div class="flex items-center gap-2.5 mb-1">
+            <span class="text-xs font-mono text-sky-400">02</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-sky-500/10 text-sky-300 border border-sky-500/20">基礎必備</span>
+            <span class="text-xs text-slate-500">HTML • GitHub Pages</span>
+          </div>
+          <h2 class="text-base font-semibold text-white">語法點簡報製作提示詞生成器</h2>
+          <p class="text-xs text-slate-400 mt-0.5">產出包含結構拆解、偏誤對比與練習的語法簡報提示詞。</p>
+        </div>
+        <a href="https://YOUR_USERNAME.github.io/grammar-slide-prompt/" target="_blank" rel="noopener noreferrer"
+           class="shrink-0 inline-flex items-center justify-center px-4 py-2 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-bold transition">
+          開啟工具 ↗
+        </a>
+      </div>
+
+      <!-- 3 -->
+      <div class="row-hover rounded-xl border border-slate-800 bg-slate-900/50 px-5 py-4 flex flex-col md:flex-row md:items-center justify-between gap-4" data-cat="core">
+        <div class="flex-1 min-w-0">
+          <div class="flex items-center gap-2.5 mb-1">
+            <span class="text-xs font-mono text-sky-400">03</span>
