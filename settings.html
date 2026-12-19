@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>設定 | 華語備課系統</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    button, input, select { font: inherit; }
+    a { text-decoration: none; }
+    body {
+      font-family: "Noto Sans TC", sans-serif;
+      background: #f7f8fa;
+      color: #1f2937;
+    }
+    .flex { display:flex; }
+    .hidden { display:none; }
+    .flex-col { flex-direction:column; }
+    .flex-1 { flex:1; }
+    .shrink-0 { flex-shrink:0; }
+    .min-h-screen { min-height:100vh; }
+    .min-w-0 { min-width:0; }
+    .w-64 { width:16rem; }
+    .h-16 { height:4rem; }
+    .h-9 { height:2.25rem; }
+    .w-9 { width:2.25rem; }
+    .h-8 { height:2rem; }
+    .w-8 { width:2rem; }
+    .h-5 { height:1.25rem; }
+    .w-5 { width:1.25rem; }
+    .h-9 { height:2.25rem; }
+    .w-32 { width:8rem; }
+    .items-center { align-items:center; }
+    .justify-between { justify-content:space-between; }
+    .justify-center { justify-content:center; }
+    .gap-2 { gap:.5rem; }
+    .gap-2\\.5 { gap:.625rem; }
+    .gap-3 { gap:.75rem; }
+    .gap-4 { gap:1rem; }
+    .gap-5 { gap:1.25rem; }
+    .space-y-1 > * + * { margin-top:.25rem; }
+    .divide-y > * + * { border-top-width:1px; }
+    .divide-slate-100 > * + * { border-top-color:#f1f5f9; border-top-style:solid; }
+    .border-r { border-right:1px solid #e2e8f0; }
+    .border-b { border-bottom:1px solid #e2e8f0; }
+    .border-t { border-top:1px solid #e2e8f0; }
+    .border { border:1px solid #e2e8f0; }
+    .border-slate-100 { border-color:#f1f5f9; }
+    .border-slate-200 { border-color:#e2e8f0; }
+    .border-slate-300 { border-color:#cbd5e1; }
+    .border-indigo-500 { border-color:#6366f1; }
+    .bg-white { background:#fff; }
+    .bg-white\\/90 { background:rgba(255,255,255,.9); }
+    .bg-slate-50 { background:#f8fafc; }
+    .bg-slate-200 { background:#e2e8f0; }
+    .bg-slate-900 { background:#0f172a; }
+    .bg-indigo-50 { background:#eef2ff; }
+    .bg-indigo-600 { background:#4f46e5; }
+    .text-white { color:#fff; }
+    .text-slate-400 { color:#94a3b8; }
+    .text-slate-500 { color:#64748b; }
+    .text-slate-600 { color:#475569; }
+    .text-slate-700 { color:#334155; }
+    .text-slate-800 { color:#1e293b; }
+    .text-slate-900 { color:#0f172a; }
+    .text-indigo-700 { color:#4338ca; }
+    .text-xs { font-size:.75rem; line-height:1rem; }
+    .text-sm { font-size:.875rem; line-height:1.25rem; }
+    .text-base { font-size:1rem; line-height:1.5rem; }
+    .text-lg { font-size:1.125rem; line-height:1.75rem; }
+    .font-medium { font-weight:500; }
+    .font-semibold { font-weight:600; }
+    .font-bold { font-weight:700; }
+    .truncate { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .p-4 { padding:1rem; }
+    .p-5 { padding:1.25rem; }
+    .px-2 { padding-left:.5rem; padding-right:.5rem; }
+    .px-3 { padding-left:.75rem; padding-right:.75rem; }
+    .px-3\\.5 { padding-left:.875rem; padding-right:.875rem; }
+    .px-4 { padding-left:1rem; padding-right:1rem; }
+    .px-5 { padding-left:1.25rem; padding-right:1.25rem; }
+    .px-6 { padding-left:1.5rem; padding-right:1.5rem; }
+    .py-2 { padding-top:.5rem; padding-bottom:.5rem; }
+    .py-2\\.5 { padding-top:.625rem; padding-bottom:.625rem; }
+    .py-3 { padding-top:.75rem; padding-bottom:.75rem; }
+    .py-4 { padding-top:1rem; padding-bottom:1rem; }
+    .py-8 { padding-top:2rem; padding-bottom:2rem; }
+    .mb-1 { margin-bottom:.25rem; }
+    .mb-2 { margin-bottom:.5rem; }
+    .mb-4 { margin-bottom:1rem; }
+    .mb-8 { margin-bottom:2rem; }
+    .mt-0\\.5 { margin-top:.125rem; }
+    .rounded-lg { border-radius:.5rem; }
+    .rounded-xl { border-radius:.75rem; }
+    .rounded-full { border-radius:9999px; }
+    .overflow-hidden { overflow:hidden; }
+    .shadow-sm { box-shadow:0 1px 2px rgba(15,23,42,.08); }
+    .shadow-lg { box-shadow:0 10px 20px rgba(15,23,42,.16); }
+    .outline-none { outline:none; }
+    .w-full { width:100%; }
+    .mx-auto { margin-left:auto; margin-right:auto; }
+    .max-w-4xl { max-width:56rem; }
+    .grid { display:grid; }
+    .fixed { position:fixed; }
+    .bottom-6 { bottom:1.5rem; }
+    .left-1\\/2 { left:50%; }
+    .-translate-x-1\\/2 { transform:translateX(-50%); }
+    .translate-y-4 { transform:translateY(1rem); }
+    .translate-y-0 { transform:translateY(0); }
+    .opacity-0 { opacity:0; }
+    .opacity-100 { opacity:1; }
+    .pointer-events-none { pointer-events:none; }
+    .transition-all { transition-property:all; }
+    .transition { transition:.15s ease; }
+    .hover\\:bg-slate-50:hover { background:#f8fafc; }
+    .hover\\:bg-indigo-700:hover { background:#4338ca; }
+    .focus\\:ring-4:focus { box-shadow:0 0 0 4px rgba(99,102,241,.12); }
+    .focus\\:ring-indigo-100:focus { box-shadow:0 0 0 4px #e0e7ff; }
+    .focus\\:ring-indigo-50:focus { box-shadow:0 0 0 4px #eef2ff; }
+    .focus\\:border-indigo-500:focus { border-color:#6366f1; }
+    @media (min-width:768px) {
+      .md\\:flex { display:flex; }
+      .md\\:grid-cols-2 { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .md\\:px-6 { padding-left:1.5rem; padding-right:1.5rem; }
+      .md\\:px-8 { padding-left:2rem; padding-right:2rem; }
+      .md\\:py-10 { padding-top:2.5rem; padding-bottom:2.5rem; }
+      .md\\:p-6 { padding:1.5rem; }
+    }
+    .setting-card {
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .setting-card:focus-within {
+      border-color: #a5b4fc;
+      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.08);
+    }
+    .toggle {
+      width: 44px;
+      height: 24px;
+      border-radius: 999px;
+      background: #d1d5db;
+      padding: 2px;
+      transition: background 0.18s ease;
+    }
+    .toggle::after {
+      content: "";
+      display: block;
+      width: 20px;
+      height: 20px;
+      border-radius: 999px;
+      background: white;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.22);
+      transition: transform 0.18s ease;
+    }
+    .toggle[aria-checked="true"] { background: #4f46e5; }
+    .toggle[aria-checked="true"]::after { transform: translateX(20px); }
+  </style>
+</head>
+<body>
+  <div class="min-h-screen flex">
+    <aside class="hidden md:flex w-64 shrink-0 border-r border-slate-200 bg-white flex-col">
+      <div class="h-16 px-6 flex items-center border-b border-slate-100">
+        <a href="lesson-plan.html" class="flex items-center gap-2.5 font-bold text-slate-900">
+          <span class="grid h-8 w-8 place-items-center rounded-lg bg-indigo-600 text-white">
+            <svg viewBox="0 0 24 24" fill="none" class="h-5 w-5" aria-hidden="true">
+              <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z" stroke="currentColor" stroke-width="1.7"/>
+              <path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 18.5v2Z" fill="currentColor" opacity=".18"/>
+            </svg>
+          </span>
+          華語備課
+        </a>
+      </div>
+      <nav class="flex-1 p-4 space-y-1" aria-label="主要導覽">
+        <a href="lesson-plan.html" class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium text-slate-600 hover:bg-slate-50">
+          <svg viewBox="0 0 24 24" fill="none" class="h-5 w-5" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10M9 20v-6h6v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          總覽
+        </a>
+        <a href="settings.html" class="flex items-center gap-3 rounded-lg bg-indigo-50 px-3 py-2.5 text-sm font-semibold text-indigo-700" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" class="h-5 w-5" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z" stroke="currentColor" stroke-width="1.7"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-1.86 1.86-.06-.06A1.7 1.7 0 0 0 16 18.4a1.7 1.7 0 0 0-1 .64V19.1H12.3v-.06a1.7 1.7 0 0 0-1-.64 1.7 1.7 0 0 0-1.88.34l-.06.06-1.86-1.86.06-.06A1.7 1.7 0 0 0 7.9 15a1.7 1.7 0 0 0-.64-1H7.2v-2.7h.06a1.7 1.7 0 0 0 .64-1 1.7 1.7 0 0 0-.34-1.88l-.06-.06 1.86-1.86.06.06A1.7 1.7 0 0 0 11.3 6.9a1.7 1.7 0 0 0 1-.64V6.2H15v.06a1.7 1.7 0 0 0 1 .64 1.7 1.7 0 0 0 1.88-.34l.06-.06 1.86 1.86-.06.06A1.7 1.7 0 0 0 19.4 10a1.7 1.7 0 0 0 .64 1h.06v2.7h-.06a1.7 1.7 0 0 0-.64 1.3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          設定
+        </a>
+      </nav>
+      <div class="p-4 border-t border-slate-100">
+        <div class="flex items-center gap-3 px-2">
+          <div class="h-9 w-9 rounded-full bg-slate-200 flex items-center justify-center text-sm font-bold text-slate-600">教</div>
+          <div class="min-w-0">
+            <p class="truncate text-sm font-semibold text-slate-800">華語教師</p>
+            <p class="truncate text-xs text-slate-400">本機使用者</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="min-w-0 flex-1">
+      <header class="h-16 border-b border-slate-200 bg-white/90 px-5 md:px-8 flex items-center justify-between">
+        <div>
+          <h1 class="text-lg font-bold text-slate-900">設定</h1>
+        </div>
+        <button id="saveButton" type="button" class="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-700 focus:outline-none focus:ring-4 focus:ring-indigo-100">
+          儲存變更
+        </button>
+      </header>
+
+      <div class="mx-auto max-w-4xl px-5 py-8 md:px-8 md:py-10">
+        <section class="mb-8">
+          <h2 class="mb-1 text-base font-bold text-slate-900">個人資料</h2>
+          <p class="mb-4 text-sm text-slate-500">管理顯示名稱與預設課程資料。</p>
+          <div class="setting-card rounded-xl border border-slate-200 bg-white p-5 md:p-6">
+            <div class="grid gap-5 md:grid-cols-2">
+              <label class="block">
+                <span class="mb-2 block text-sm font-semibold text-slate-700">顯示名稱</span>
+                <input id="displayName" type="text" value="華語教師" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 outline-none focus:border-indigo-500 focus:ring-4 focus:ring-indigo-50" />
+              </label>
+              <label class="block">
+                <span class="mb-2 block text-sm font-semibold text-slate-700">預設教材程度</span>
+                <select id="defaultLevel" class="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 outline-none focus:border-indigo-500 focus:ring-4 focus:ring-indigo-50">
+                  <option>入門級</option>
+                  <option selected>初級</option>
+                  <option>中級</option>
+                  <option>中高級</option>
+                  <option>高級</option>
+                </select>
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <section class="mb-8">
+          <h2 class="mb-1 text-base font-bold text-slate-900">偏好設定</h2>
+          <p class="mb-4 text-sm text-slate-500">調整介面語言與生成工具的預設選項。</p>
+          <div class="overflow-hidden rounded-xl border border-slate-200 bg-white divide-y divide-slate-100">
+            <div class="flex items-center justify-between gap-4 px-5 py-4 md:px-6">
+              <div>
+                <p class="text-sm font-semibold text-slate-800">介面語言</p>
+                <p class="mt-0.5 text-xs text-slate-500">選擇頁面與說明文字的語言</p>
+              </div>
+              <select id="language" class="w-32 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-indigo-500">
+                <option value="zh-Hant" selected>繁體中文</option>
+                <option value="zh-Hans">简体中文</option>
+                <option value="en">English</option>
+              </select>
+            </div>
+            <div class="flex items-center justify-between gap-4 px-5 py-4 md:px-6">
+              <div>
+                <p class="text-sm font-semibold text-slate-800">深色模式</p>
+                <p class="mt-0.5 text-xs text-slate-500">使用較深色的介面配色</p>
+              </div>
+              <button type="button" class="toggle" role="switch" aria-checked="false" aria-label="深色模式"></button>
+            </div>
+            <div class="flex items-center justify-between gap-4 px-5 py-4 md:px-6">
+              <div>
+                <p class="text-sm font-semibold text-slate-800">簡潔模式</p>
+                <p class="mt-0.5 text-xs text-slate-500">隱藏次要說明，保留主要操作</p>
+              </div>
+              <button type="button" class="toggle" role="switch" aria-checked="false" aria-label="簡潔模式"></button>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="mb-1 text-base font-bold text-slate-900">通知與儲存</h2>
+          <p class="mb-4 text-sm text-slate-500">管理自動儲存與提示訊息。</p>
+          <div class="overflow-hidden rounded-xl border border-slate-200 bg-white divide-y divide-slate-100">
+            <div class="flex items-center justify-between gap-4 px-5 py-4 md:px-6">
+              <div>
+                <p class="text-sm font-semibold text-slate-800">自動儲存設定</p>
+                <p class="mt-0.5 text-xs text-slate-500">變更後儲存在此瀏覽器</p>
+              </div>
+              <button type="button" class="toggle" role="switch" aria-checked="true" aria-label="自動儲存設定"></button>
+            </div>
+            <div class="flex items-center justify-between gap-4 px-5 py-4 md:px-6">
+              <div>
+                <p class="text-sm font-semibold text-slate-800">操作完成提示</p>
+                <p class="mt-0.5 text-xs text-slate-500">複製或儲存後顯示通知</p>
+              </div>
+              <button type="button" class="toggle" role="switch" aria-checked="true" aria-label="操作完成提示"></button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast" class="pointer-events-none fixed bottom-6 left-1/2 -translate-x-1/2 translate-y-4 rounded-lg bg-slate-900 px-4 py-3 text-sm font-medium text-white opacity-0 shadow-lg transition-all" role="status" aria-live="polite">
+    設定已儲存
+  </div>
+
+  <script>
+    const STORAGE_KEY = "tcfl-settings";
+    const displayName = document.getElementById("displayName");
+    const defaultLevel = document.getElementById("defaultLevel");
+    const language = document.getElementById("language");
+    const toggles = [...document.querySelectorAll(".toggle")];
+    const saveButton = document.getElementById("saveButton");
+    const toast = document.getElementById("toast");
+
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    if (saved.displayName) displayName.value = saved.displayName;
+    if (saved.defaultLevel) defaultLevel.value = saved.defaultLevel;
+    if (saved.language) language.value = saved.language;
+    toggles.forEach((toggle, index) => {
+      if (typeof saved.toggles?.[index] === "boolean") {
+        toggle.setAttribute("aria-checked", String(saved.toggles[index]));
+      }
+    });
+
+    toggles.forEach(toggle => {
+      toggle.addEventListener("click", () => {
+        const next = toggle.getAttribute("aria-checked") !== "true";
+        toggle.setAttribute("aria-checked", String(next));
+      });
+    });
+
+    function saveSettings() {
+      const settings = {
+        displayName: displayName.value.trim(),
+        defaultLevel: defaultLevel.value,
+        language: language.value,
+        toggles: toggles.map(toggle => toggle.getAttribute("aria-checked") === "true")
+      };
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(settings));
+      toast.classList.remove("opacity-0", "translate-y-4");
+      toast.classList.add("opacity-100", "translate-y-0");
+      window.setTimeout(() => {
+        toast.classList.add("opacity-0", "translate-y-4");
+        toast.classList.remove("opacity-100", "translate-y-0");
+      }, 1800);
+    }
+
+    saveButton.addEventListener("click", saveSettings);
+  </script>
+</body>
+</html>
